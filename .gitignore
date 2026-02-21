@@ -1,4 +1,4 @@
-.env
+.env_embed
 chroma_*
 chroma
 .DS_Store
